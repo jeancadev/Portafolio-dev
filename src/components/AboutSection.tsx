@@ -261,32 +261,26 @@ const AboutSection = () => {
               <div className="specialization-list">
                 <div className="tree-item">
                   <span className="tree-branch">├──</span>
-                  <span className="tree-icon">💡</span>
                   <span className="tree-label">{t('area1')}</span>
                 </div>
                 <div className="tree-item">
                   <span className="tree-branch">├──</span>
-                  <span className="tree-icon">⚡</span>
                   <span className="tree-label">{t('area2')}</span>
                 </div>
                 <div className="tree-item">
                   <span className="tree-branch">├──</span>
-                  <span className="tree-icon">🐳</span>
                   <span className="tree-label">{t('area3')}</span>
                 </div>
                 <div className="tree-item">
                   <span className="tree-branch">├──</span>
-                  <span className="tree-icon">☁️</span>
                   <span className="tree-label">{t('area4')}</span>
                 </div>
                 <div className="tree-item">
                   <span className="tree-branch">├──</span>
-                  <span className="tree-icon">🔄</span>
                   <span className="tree-label">{t('area5')}</span>
                 </div>
                 <div className="tree-item">
                   <span className="tree-branch">└──</span>
-                  <span className="tree-icon">🧠</span>
                   <span className="tree-label">{t('area6')}</span>
                 </div>
               </div>
